@@ -1,0 +1,72 @@
+// =========================================================
+// Portfolio interactions
+// 1. Mobile menu toggle
+// 2. Header background on scroll
+// 3. Highlight the nav link for the section in view
+// 4. Fade-in elements as you scroll
+// 5. Current year in the footer
+// =========================================================
+
+const header = document.querySelector(".site-header");
+const toggle = document.querySelector(".nav-toggle");
+const navLinks = document.querySelector(".nav-links");
+const links = document.querySelectorAll(".nav-links a");
+
+// 1. Mobile menu
+toggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  toggle.setAttribute("aria-expanded", isOpen);
+  toggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+  document.body.style.overflow = isOpen ? "hidden" : "";
+});
+
+// Close the menu after a link is clicked (mobile)
+links.forEach((link) =>
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+  })
+);
+
+// 2. Header gets a background once you scroll down
+window.addEventListener("scroll", () => {
+  header.classList.toggle("scrolled", window.scrollY > 20);
+});
+
+// 3. Active nav link
+const sections = document.querySelectorAll("main section[id]");
+const sectionObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        links.forEach((link) =>
+          link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`)
+        );
+      }
+    });
+  },
+  { rootMargin: "-45% 0px -50% 0px" }
+);
+sections.forEach((section) => sectionObserver.observe(section));
+
+// 4. Reveal on scroll (with a small stagger for grid items)
+const revealObserver = new IntersectionObserver(
+  (entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.15 }
+);
+document.querySelectorAll(".reveal").forEach((el) => {
+  const siblings = [...el.parentElement.children].filter((c) => c.classList.contains("reveal"));
+  el.style.transitionDelay = `${Math.min(siblings.indexOf(el) * 70, 500)}ms`;
+  revealObserver.observe(el);
+});
+
+// 5. Footer year
+document.getElementById("year").textContent = new Date().getFullYear();

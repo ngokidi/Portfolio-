@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name, a web development student." />
+
+  <!-- Google Fonts: Italiana (display), Cormorant Garamond (serif accents), Manrope (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Italiana&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome icons (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">YOUR<span>NAME</span></a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+        <li><a href="#skills"><i class="fa-solid fa-code"></i> Skills</a></li>
+        <li><a href="#projects"><i class="fa-solid fa-folder-open"></i> Projects</a></li>
+        <li><a href="#contact" class="nav-cta"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO / HOME ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">Web Development Portfolio · 2026</p>
+        <h1 class="hero-title reveal">
+          Welcome<br />to my work
+        </h1>
+        <p class="hero-sub reveal">
+          I'm a web development student building clean, accessible,
+          and thoughtfully designed websites, one project at a time.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-dark">View projects <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <!-- Decorative arch (inspired by the Patrizia Garganti example) -->
+      <div class="arch reveal" aria-hidden="true">
+        <div class="arch-glow"></div>
+        <div class="pedestal pedestal-1"></div>
+        <div class="pedestal pedestal-2"></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT / BIO ================= -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-photo reveal">
+          <!-- Replace the placeholder div with: <img src="images/me.jpg" alt="Portrait of Your Name"> -->
+          <div class="photo-placeholder">
+            <i class="fa-regular fa-image"></i>
+            <span>Your photo</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="section-label reveal">01 · About</p>
+          <h2 class="section-title reveal">A little<br />about me</h2>
+          <p class="lead reveal">
+            Hi, I'm <strong>Your Name</strong>, a student in the Web Development
+            program at <em>Your College</em>. I love turning ideas into
+            websites that look simple, feel warm, and work for everyone.
+          </p>
+          <p class="reveal">
+            Before coding, I was interested in <em>[design / music / photography / etc.]</em>,
+            and that still shapes how I approach layout and detail. This site
+            collects the projects I build throughout the course, from my first
+            HTML page to full interactive apps.
+          </p>
+
+          <ul class="facts reveal">
+            <li><span>Based in</span>Your City, ST</li>
+            <li><span>Studying</span>Web Development</li>
+            <li><span>Currently</span>Learning JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label reveal">02 · Skills</p>
+          <h2 class="section-title reveal">Tools I work with</h2>
+        </div>
+
+        <!-- Add or remove skills by copying a <li>. Browse icons at fontawesome.com/icons -->
+        <ul class="skills-grid">
+          <li class="skill reveal"><i class="fa-brands fa-html5"></i><span>HTML5</span></li>
+          <li class="skill reveal"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></li>
+          <li class="skill reveal"><i class="fa-brands fa-js"></i><span>JavaScript</span></li>
+          <li class="skill reveal"><i class="fa-brands fa-react"></i><span>React</span></li>
+          <li class="skill reveal"><i class="fa-brands fa-node-js"></i><span>Node.js</span></li>
+          <li class="skill reveal"><i class="fa-brands fa-bootstrap"></i><span>Bootstrap</span></li>
+          <li class="skill reveal"><i class="fa-brands fa-git-alt"></i><span>Git</span></li>
+          <li class="skill reveal"><i class="fa-brands fa-github"></i><span>GitHub</span></li>
+          <li class="skill reveal"><i class="fa-brands fa-figma"></i><span>Figma</span></li>
+          <li class="skill reveal"><i class="fa-solid fa-mobile-screen"></i><span>Responsive</span></li>
+          <li class="skill reveal"><i class="fa-solid fa-universal-access"></i><span>Accessibility</span></li>
+          <li class="skill reveal"><i class="fa-solid fa-database"></i><span>SQL</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="section-label reveal">03 · Projects</p>
+            <h2 class="section-title reveal">Selected work</h2>
+          </div>
+          <p class="section-note reveal">
+            Projects from my web development course. New work is added as I finish it.
+          </p>
+        </div>
+
+        <!-- Copy an <article class="project"> block for each new project -->
+        <div class="projects-grid">
+
+          <article class="project reveal">
+            <div class="project-media media-1">
+              <!-- Replace with: <img src="images/project1.jpg" alt="Screenshot of Project One"> -->
+              <span class="project-num">01</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="status status-soon">In progress</span>
+                <span>Week 1–3</span>
+              </div>
+              <h3>Personal Landing Page</h3>
+              <p>A responsive one-page site built with semantic HTML and modern CSS layout (Flexbox &amp; Grid).</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+              <div class="project-links">
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                <a href="#" aria-label="Source code"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-media media-2"><span class="project-num">02</span></div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="status">Coming soon</span>
+                <span>Week 4–6</span>
+              </div>
+              <h3>Interactive To-Do App</h3>
+              <p>A task manager using JavaScript DOM manipulation and localStorage to save your list.</p>
+              <ul class="tags"><li>JavaScript</li><li>DOM</li></ul>
+              <div class="project-links">
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-media media-3"><span class="project-num">03</span></div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="status">Coming soon</span>
+                <span>Week 7–9</span>
+              </div>
+              <h3>Weather Dashboard</h3>
+              <p>Fetches live data from a public weather API and displays a clean, responsive forecast.</p>
+              <ul class="tags"><li>Fetch API</li><li>JSON</li></ul>
+              <div class="project-links">
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-media media-4"><span class="project-num">04</span></div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="status">Coming soon</span>
+                <span>Final project</span>
+              </div>
+              <h3>Capstone Web App</h3>
+              <p>A full project built with a front-end framework, from wireframe to deployed site.</p>
+              <ul class="tags"><li>React</li><li>Node.js</li></ul>
+              <div class="project-links">
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <p class="section-label reveal">04 · Contact</p>
+        <h2 class="contact-title reveal">Let's create<br />something together</h2>
+        <a href="mailto:you@example.com" class="contact-email reveal">you@example.com</a>
+
+        <ul class="socials reveal">
+          <li><a href="https://github.com/" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
+          <li><a href="https://linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          <li><a href="https://codepen.io/" aria-label="CodePen"><i class="fa-brands fa-codepen"></i></a></li>
+          <li><a href="mailto:you@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <p>© <span id="year"></span> Your Name. Built from scratch with HTML, CSS &amp; JS.</p>
+      <a href="#home" class="back-top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+    <p class="footer-wordmark" aria-hidden="true">YOUR NAME</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
