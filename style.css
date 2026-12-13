@@ -194,7 +194,10 @@ ul { list-style: none; }
 .skill:hover i { transform: translateY(-4px) scale(1.08); color: var(--accent); }
 
 /* ---------- Projects ---------- */
-.projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
+.project { display: flex; flex-direction: column; }
+.project-body { flex: 1; display: flex; flex-direction: column; }
+.project-links { margin-top: auto; }
 .project {
   background: var(--bg-alt); border-radius: var(--radius); overflow: hidden;
   transition: transform .4s var(--ease), box-shadow .4s;
@@ -315,6 +318,9 @@ ul { list-style: none; }
 }
 
 /* ---------- Responsive ---------- */
+@media (max-width: 1080px) {
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
+}
 @media (max-width: 860px) {
   .nav-toggle { display: block; z-index: 60; }
   .nav-links {
