@@ -199,7 +199,7 @@ ul { list-style: none; }
   background: var(--bg-alt); border-radius: var(--radius); overflow: hidden;
   transition: transform .4s var(--ease), box-shadow .4s;
 }
-.project:hover { transform: translateY(-6px); box-shadow: 0 24px 50px -24px rgba(28,27,25,.25); }
+.project.visible:hover { transform: translateY(-6px); box-shadow: 0 24px 50px -24px rgba(28,27,25,.25); }
 .project-media { aspect-ratio: 16 / 10; position: relative; overflow: hidden; }
 .project-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
 .project:hover .project-media img { transform: scale(1.04); }
@@ -222,6 +222,55 @@ ul { list-style: none; }
 .project-links { display: flex; gap: 1.4rem; border-top: 1px solid var(--line); padding-top: 1.1rem; }
 .project-links a { font-size: .85rem; font-weight: 700; display: inline-flex; align-items: center; gap: .45rem; }
 .project-links a:hover { color: var(--accent); }
+
+.project-media { display: block; }
+.project-icon {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  font-size: 4.5rem; color: rgba(255,255,255,.85); transition: transform .5s var(--ease);
+}
+.project:hover .project-icon { transform: translate(-50%, -50%) scale(1.08); }
+
+/* ---------- Yearbook gallery ---------- */
+.section-note p { margin-bottom: 1rem; }
+.awards { display: grid; gap: .5rem; }
+.awards li { display: flex; gap: .6rem; align-items: baseline; font-size: .92rem; color: var(--ink); }
+.awards i { color: var(--accent); }
+
+/* Masonry layout: images keep their real shape (spreads and single pages), no cropping */
+.gallery { columns: 3; column-gap: 1.2rem; }
+.gallery-item {
+  position: relative; border: 0; padding: 0; cursor: zoom-in; background: #fff;
+  display: block; width: 100%; margin-bottom: 1.2rem; break-inside: avoid;
+  border-radius: 12px; overflow: hidden;
+  box-shadow: 0 10px 30px -18px rgba(43,35,29,.45);
+  transition: transform .4s var(--ease), box-shadow .4s;
+}
+.gallery-item img { width: 100%; height: auto; transition: transform .6s var(--ease); }
+.gallery-item span {
+  position: absolute; left: .8rem; bottom: .8rem; padding: .35rem .8rem; border-radius: 999px;
+  background: rgba(248,243,236,.92); font-family: var(--font-body); font-size: .78rem; font-weight: 700; color: var(--ink);
+  opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s var(--ease);
+}
+.gallery-item.visible:hover, .gallery-item.visible:focus-visible { transform: translateY(-4px); box-shadow: 0 24px 44px -20px rgba(43,35,29,.5); }
+.gallery-item:hover img { transform: scale(1.03); }
+.gallery-item:hover span, .gallery-item:focus-visible span { opacity: 1; transform: none; }
+
+.lightbox {
+  position: fixed; inset: 0; z-index: 100; background: rgba(28,22,18,.94);
+  display: flex; align-items: center; justify-content: center; padding: 3rem 4.5rem;
+}
+.lightbox[hidden] { display: none; }
+.lightbox figure { max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.lightbox img { max-width: 100%; max-height: calc(100vh - 9rem); object-fit: contain; border-radius: 6px; }
+.lightbox figcaption { color: #f3ebe0; font-weight: 600; letter-spacing: .04em; }
+.lightbox button {
+  position: absolute; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35);
+  background: transparent; color: #fff; font-size: 1.1rem; cursor: pointer; transition: background .2s;
+}
+.lightbox button:hover { background: rgba(255,255,255,.15); }
+.lb-close { top: 1.2rem; right: 1.2rem; }
+.lb-prev { left: 1.2rem; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 1.2rem; top: 50%; transform: translateY(-50%); }
 
 /* ---------- Contact ---------- */
 .contact {
@@ -276,4 +325,10 @@ ul { list-style: none; }
   .nav-links a { font-size: 1.1rem; }
   .about-grid, .projects-grid { grid-template-columns: 1fr; }
   .about-photo { max-width: 420px; }
+  .gallery { columns: 2; }
+  .lightbox { padding: 4rem 1rem; }
+  .lb-prev, .lb-next { top: auto !important; bottom: 1rem; transform: none !important; }
+}
+@media (max-width: 560px) {
+  .gallery { columns: 1; }
 }

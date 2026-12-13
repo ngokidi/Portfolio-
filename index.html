@@ -32,6 +32,7 @@
         <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
         <li><a href="#skills"><i class="fa-solid fa-code"></i> Skills</a></li>
         <li><a href="#projects"><i class="fa-solid fa-folder-open"></i> Projects</a></li>
+        <li><a href="#design"><i class="fa-solid fa-swatchbook"></i> Design</a></li>
         <li><a href="#contact" class="nav-cta"><i class="fa-solid fa-envelope"></i> Contact</a></li>
       </ul>
     </nav>
@@ -152,80 +153,51 @@
             <h2 class="section-title reveal">Selected work</h2>
           </div>
           <p class="section-note reveal">
-            Projects from my web development course. New work is added as I finish it.
+            Web apps I've designed and built. Click Live to try each one.
           </p>
         </div>
 
-        <!-- Copy an <article class="project"> block for each new project -->
+        <!-- Copy an <article class="project"> block for each new project.
+             To use a screenshot, replace the <i> icon inside .project-media with:
+             <img src="images/finance-tracker.jpg" alt="Screenshot of Student Finance Tracker"> -->
         <div class="projects-grid">
 
           <article class="project reveal">
-            <div class="project-media media-1">
-              <!-- Replace with: <img src="images/project1.jpg" alt="Screenshot of Project One"> -->
+            <a href="https://ngokidi.github.io/Student_FinanceTracker/" target="_blank" rel="noopener" class="project-media media-1">
+              <i class="fa-solid fa-wallet project-icon"></i>
               <span class="project-num">01</span>
-            </div>
+            </a>
             <div class="project-body">
               <div class="project-meta">
-                <span class="status status-soon">In progress</span>
-                <span>Week 1–3</span>
+                <span class="status status-soon">MVP</span>
+                <span>System Strategy, Architecture &amp; Design</span>
               </div>
-              <h3>Personal Landing Page</h3>
-              <p>A responsive one-page site built with semantic HTML and modern CSS layout (Flexbox &amp; Grid).</p>
-              <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+              <h3>Student Finance Tracker</h3>
+              <p>A budgeting app for students that logs transactions, tracks budgets and goals, and shows spending reports. It has a light/dark theme and backup/restore, and saves everything privately in the browser.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>localStorage</li><li>AI-assisted</li></ul>
               <div class="project-links">
-                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
-                <a href="#" aria-label="Source code"><i class="fa-brands fa-github"></i> Code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project reveal">
-            <div class="project-media media-2"><span class="project-num">02</span></div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="status">Coming soon</span>
-                <span>Week 4–6</span>
-              </div>
-              <h3>Interactive To-Do App</h3>
-              <p>A task manager using JavaScript DOM manipulation and localStorage to save your list.</p>
-              <ul class="tags"><li>JavaScript</li><li>DOM</li></ul>
-              <div class="project-links">
-                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
-                <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+                <a href="https://ngokidi.github.io/Student_FinanceTracker/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                <a href="https://github.com/ngokidi/Student_FinanceTracker" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
               </div>
             </div>
           </article>
 
           <article class="project reveal">
-            <div class="project-media media-3"><span class="project-num">03</span></div>
+            <a href="https://ngokidi.github.io/NG_07-nasa-space-explorer/" target="_blank" rel="noopener" class="project-media media-4">
+              <i class="fa-solid fa-user-astronaut project-icon"></i>
+              <span class="project-num">02</span>
+            </a>
             <div class="project-body">
               <div class="project-meta">
-                <span class="status">Coming soon</span>
-                <span>Week 7–9</span>
+                <span class="status">Complete</span>
+                <span>JavaScript &amp; APIs</span>
               </div>
-              <h3>Weather Dashboard</h3>
-              <p>Fetches live data from a public weather API and displays a clean, responsive forecast.</p>
-              <ul class="tags"><li>Fetch API</li><li>JSON</li></ul>
+              <h3>NASA Space Explorer</h3>
+              <p>Browse NASA's Astronomy Picture of the Day archive. Pick a start and end date to pull in that range's space images, with a "Did you know?" fact panel.</p>
+              <ul class="tags"><li>JavaScript</li><li>Fetch API</li><li>NASA APOD</li><li>Responsive</li></ul>
               <div class="project-links">
-                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
-                <a href="#"><i class="fa-brands fa-github"></i> Code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project reveal">
-            <div class="project-media media-4"><span class="project-num">04</span></div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="status">Coming soon</span>
-                <span>Final project</span>
-              </div>
-              <h3>Capstone Web App</h3>
-              <p>A full project built with a front-end framework, from wireframe to deployed site.</p>
-              <ul class="tags"><li>React</li><li>Node.js</li></ul>
-              <div class="project-links">
-                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
-                <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+                <a href="https://ngokidi.github.io/NG_07-nasa-space-explorer/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                <a href="https://github.com/ngokidi/NG_07-nasa-space-explorer" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
               </div>
             </div>
           </article>
@@ -234,10 +206,100 @@
       </div>
     </section>
 
+    <!-- ================= GRAPHIC DESIGN / YEARBOOK ================= -->
+    <section id="design" class="section section-alt">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="section-label reveal">04 · Graphic Design</p>
+            <h2 class="section-title reveal">Yearbook:<br />"Connected"</h2>
+          </div>
+          <div class="section-note reveal">
+            <p>As Visual Editor-in-Chief of <em>The Legend</em> (2023–24), I led the visual theme for the book: typography, color, and page layouts built around the idea of being connected.</p>
+            <ul class="awards">
+              <li><i class="fa-solid fa-trophy"></i> NSPA First Class, with a mark of distinction for theme</li>
+              <li><i class="fa-solid fa-award"></i> CSMA Best of Colorado, 2nd Place: Theme Package Presentation</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Each <button> opens the image full-size. data-caption is the text shown under it. -->
+        <div class="gallery">
+          <button class="gallery-item reveal" data-full="images/yearbook/title-page.jpg" data-caption="Title Page">
+            <img src="images/yearbook/title-page.jpg" alt="Yearbook design: Title Page" loading="lazy" />
+            <span>Title Page</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/endsheet.jpg" data-caption="Front Endsheet">
+            <img src="images/yearbook/endsheet.jpg" alt="Yearbook design: Front Endsheet" loading="lazy" />
+            <span>Front Endsheet</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/opening-1.jpg" data-caption="Opening Spread 1">
+            <img src="images/yearbook/opening-1.jpg" alt="Yearbook design: Opening Spread 1" loading="lazy" />
+            <span>Opening Spread 1</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/opening-2.jpg" data-caption="Opening Spread 2">
+            <img src="images/yearbook/opening-2.jpg" alt="Yearbook design: Opening Spread 2" loading="lazy" />
+            <span>Opening Spread 2</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/opening-3.jpg" data-caption="Opening Spread 3">
+            <img src="images/yearbook/opening-3.jpg" alt="Yearbook design: Opening Spread 3" loading="lazy" />
+            <span>Opening Spread 3</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/opening-4.jpg" data-caption="Opening Spread 4">
+            <img src="images/yearbook/opening-4.jpg" alt="Yearbook design: Opening Spread 4" loading="lazy" />
+            <span>Opening Spread 4</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/divider-1.jpg" data-caption="Section Divider 1">
+            <img src="images/yearbook/divider-1.jpg" alt="Yearbook design: Section Divider 1" loading="lazy" />
+            <span>Section Divider 1</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/divider-2.jpg" data-caption="Section Divider 2">
+            <img src="images/yearbook/divider-2.jpg" alt="Yearbook design: Section Divider 2" loading="lazy" />
+            <span>Section Divider 2</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/student-life-sunrise.jpg" data-caption="Student Life: Senior Sunrise">
+            <img src="images/yearbook/student-life-sunrise.jpg" alt="Yearbook design: Student Life: Senior Sunrise" loading="lazy" />
+            <span>Student Life: Senior Sunrise</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/student-life-wish-week.jpg" data-caption="Student Life: Wish Week">
+            <img src="images/yearbook/student-life-wish-week.jpg" alt="Yearbook design: Student Life: Wish Week" loading="lazy" />
+            <span>Student Life: Wish Week</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/sports-spread-softball.jpg" data-caption="Sports: Softball">
+            <img src="images/yearbook/sports-spread-softball.jpg" alt="Yearbook design: Sports: Softball" loading="lazy" />
+            <span>Sports: Softball</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/sports-spread.jpg" data-caption="Sports: Football">
+            <img src="images/yearbook/sports-spread.jpg" alt="Yearbook design: Sports: Football" loading="lazy" />
+            <span>Sports: Football</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/closing-page.jpg" data-caption="Closing Page">
+            <img src="images/yearbook/closing-page.jpg" alt="Yearbook design: Closing Page" loading="lazy" />
+            <span>Closing Page</span>
+          </button>
+          <button class="gallery-item reveal" data-full="images/yearbook/back-endsheet.jpg" data-caption="Back Endsheet">
+            <img src="images/yearbook/back-endsheet.jpg" alt="Yearbook design: Back Endsheet" loading="lazy" />
+            <span>Back Endsheet</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox (full-size image viewer) -->
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lb-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+      <figure>
+        <img src="" alt="" />
+        <figcaption></figcaption>
+      </figure>
+      <button class="lb-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
     <!-- ================= CONTACT ================= -->
     <section id="contact" class="section contact">
       <div class="container contact-inner">
-        <p class="section-label reveal">04 · Contact</p>
+        <p class="section-label reveal">05 · Contact</p>
         <h2 class="contact-title reveal">Let's create<br />something together</h2>
         <a href="mailto:nidhisgokidi@gmail.com" class="contact-email reveal">nidhisgokidi@gmail.com</a>
 

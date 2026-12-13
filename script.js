@@ -70,3 +70,45 @@ document.querySelectorAll(".reveal").forEach((el) => {
 
 // 5. Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// 6. Yearbook lightbox
+const galleryItems = [...document.querySelectorAll(".gallery-item")];
+const lightbox = document.getElementById("lightbox");
+if (lightbox && galleryItems.length) {
+  const lbImg = lightbox.querySelector("img");
+  const lbCap = lightbox.querySelector("figcaption");
+  let current = 0;
+  let lastFocus = null;
+
+  const show = (i) => {
+    current = (i + galleryItems.length) % galleryItems.length;
+    const item = galleryItems[current];
+    lbImg.src = item.dataset.full;
+    lbImg.alt = item.querySelector("img").alt;
+    lbCap.textContent = `${item.dataset.caption} (${current + 1} / ${galleryItems.length})`;
+  };
+  const open = (i) => {
+    lastFocus = document.activeElement;
+    show(i);
+    lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+    lightbox.querySelector(".lb-close").focus();
+  };
+  const close = () => {
+    lightbox.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus) lastFocus.focus();
+  };
+
+  galleryItems.forEach((item, i) => item.addEventListener("click", () => open(i)));
+  lightbox.querySelector(".lb-close").addEventListener("click", close);
+  lightbox.querySelector(".lb-prev").addEventListener("click", () => show(current - 1));
+  lightbox.querySelector(".lb-next").addEventListener("click", () => show(current + 1));
+  lightbox.addEventListener("click", (e) => { if (e.target === lightbox) close(); });
+  document.addEventListener("keydown", (e) => {
+    if (lightbox.hidden) return;
+    if (e.key === "Escape") close();
+    if (e.key === "ArrowLeft") show(current - 1);
+    if (e.key === "ArrowRight") show(current + 1);
+  });
+}
